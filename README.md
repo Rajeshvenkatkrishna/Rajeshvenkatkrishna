@@ -4,7 +4,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+there%2C+I'm+Rajesh+A+%F0%9F%91%8B;Data+Analyst+%7C+MSc+Data+Science;Python+%7C+R+%7C+SQL+%7C+Power+BI+%7C+Tableau;Published+Researcher+%40+Springer+%2F+ICDECT-2025)](https://git.io/typing-svg)
 
-[![Profile Views](https://komarev.com/ghpvc/?username=rajvenkatkrishna2003&style=flat-square&color=70a5fd&label=Profile+Views)](https://github.com/rajvenkatkrishna2003)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/contact-rajesh-a-2k3)
 [![Email](https://img.shields.io/badge/Email-rajvenkatkrishna2003%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rajvenkatkrishna2003@gmail.com)
 
